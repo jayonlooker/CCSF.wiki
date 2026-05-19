@@ -7,4 +7,4 @@ CCSF was founded in 1934 by Archibald Jeter Cloud, the Chief Deputy Superintende
 ## THE TRUTH SHALL MAKE YOU FREE
 <img src="https://github.com/onlookerjay/CCSF/blob/main/Images/CCSF_logo.png" width="60" height="60">
 
-## My Current Project [text](https://docs.google.com/presentation/d/11NAd2OICZxZbbAP5XPmFpKzw6R6qRd9VwhjpnsHQCF4/edit?usp=sharing)
+## [My Current Project](https://docs.google.com/presentation/d/11NAd2OICZxZbbAP5XPmFpKzw6R6qRd9VwhjpnsHQCF4/edit?usp=sharing)
